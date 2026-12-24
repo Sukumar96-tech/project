@@ -1,0 +1,9 @@
+#shiva{
+    background-color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+    height: auto;
+    width: 300px;
+    margin: 5px;
+    border: 3px solid rgb(red rgb(76, 178, 76) blue / alpha);
+}
